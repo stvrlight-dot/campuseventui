@@ -1,0 +1,21 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f6fa;
+}
+
+.content {
+  flex: 1;
+  padding: 2rem;
+  width: 100%;
+  min-height: calc(100vh - 140px);
+  background: #f5f6fa;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #2c3e50;
+  color: #bdc3c7;
+}

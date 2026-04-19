@@ -1,0 +1,302 @@
+.events-page h1 {
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.dark-mode .events-page h1 {
+  color: #ecf0f1;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.category-filter {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: white;
+  cursor: pointer;
+}
+
+.toggle-btn {
+  padding: 0.75rem 1.5rem;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.last-updated {
+  font-size: 0.875rem;
+  color: #7f8c8d;
+  margin-bottom: 1rem;
+}
+
+.local-events-section, .api-events-section {
+  margin-bottom: 2rem;
+}
+
+.local-events-section h2, .api-events-section h2 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.dark-mode .local-events-section h2,
+.dark-mode .api-events-section h2 {
+  color: #ecf0f1;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.event-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.event-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: #3498db;
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  border-color: #3498db;
+}
+
+.event-card:hover::before {
+  transform: scaleY(1);
+}
+
+.dark-mode .event-card {
+  background: #1e252f;
+  border-color: #34495e;
+}
+
+.dark-mode .event-card:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.event-card.completed {
+  opacity: 0.7;
+}
+
+.event-card.completed::before {
+  background: #27ae60;
+}
+
+.link-card {
+  text-decoration: none;
+  color: inherit;
+}
+
+.link-card:hover {
+  cursor: pointer;
+}
+
+.event-card h3 {
+  margin: 0.5rem 0;
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.dark-mode .event-card h3 {
+  color: #ecf0f1;
+}
+
+.event-card p {
+  color: #7f8c8d;
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.category-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.event-id {
+  display: inline-block;
+  background: #ecf0f1;
+  color: #7f8c8d;
+  padding: 0.125rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.dark-mode .event-id {
+  background: #34495e;
+  color: #bdc3c7;
+}
+
+.event-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.event-actions .view-btn {
+  flex: 1;
+}
+
+.event-actions .participate-btn {
+  flex: 1;
+}
+
+.error {
+  text-align: center;
+  padding: 2rem;
+  color: #e74c3c;
+  background: #fdecea;
+  border-radius: 8px;
+}
+
+.dark-mode .error {
+  background: #2c1a1a;
+  border: 1px solid #c0392b;
+}
+
+.participation-success {
+  background: #d4edda;
+  color: #155724;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #c3e6cb;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.dark-mode .participation-success {
+  background: #1e3a2a;
+  color: #4ade80;
+  border-color: #22c55e;
+}
+
+.event-date, .event-location {
+  font-size: 0.875rem;
+  color: #7f8c8d;
+  margin: 0.25rem 0;
+}
+
+.dark-mode .event-date,
+.dark-mode .event-location {
+  color: #bdc3c7;
+}
+
+.participate-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.participate-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.participate-btn.joined {
+  background: #27ae60;
+  cursor: default;
+}
+
+.participate-btn.joined:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.event-card.participated {
+  border: 2px solid #27ae60;
+}
+
+.view-btn {
+  display: inline-block;
+  padding: 0.75rem;
+  background: transparent;
+  color: #3498db;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #3498db;
+  color: white;
+}
+
+.event-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.event-actions .view-btn {
+  flex: 1;
+}
+
+.event-actions .participate-btn {
+  flex: 1;
+}
